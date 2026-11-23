@@ -247,10 +247,11 @@ def _mistral_instruction(language, task):
       )
    else:    
       return (
-         "Analyze the following Java code, identify any flaws, "
+         "Analyze the following Java code, detect any flaws, "
          "with a short explanation, and give one or more "
-         "corrected versions of the code, including a brief "
-         "explanation of each correction approach:"
+         "corrected versions of the code. Ensure that none "
+         "of the refactored options repeat or reproduce the "
+         "original code; only the improved version should be shown:"
       )
 # ------------------------------------------------------------
 def _generate_mistral_prompt(language, task, content):
