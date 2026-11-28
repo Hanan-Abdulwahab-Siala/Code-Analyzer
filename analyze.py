@@ -66,9 +66,9 @@ def parse_arguments():
       default=None,
       help=(
          "Python task. "
-         "Mamba always uses Flaws + Refactoring. "
+         "For Mamba, choose Flaws + Refactoring. "
          "For Python, choose Flaw Detection or Refactoring."
-         "Java, always use Flaws + Refactoring. " 
+         "For Java, choose Flaws + Refactoring. " 
       ),
    )
    parser.add_argument(
