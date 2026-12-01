@@ -206,8 +206,11 @@ def load_selected_model(model_family, language, task, model_version, model_type)
       if model_family == "DeepSeek":
          task = "Flaws + Refactoring"
          model_version = 1
-      elif language == "Mamba" or language == "Java":
+      elif language == "Mamba":
          task = "Flaws + Refactoring"
+      elif language == "Java":
+         task = "Flaws + Refactoring"
+         model_version = 1
       elif (language == "Python" and task == "Refactoring"):
          model_version = 1
       info = load_model(
@@ -290,6 +293,7 @@ def analyze_code(code, language, task):
          final_output=final_output,
          language=language,
          task=info["task"],
+         model_family=info["model_family"],
          model_type=info["model_type"],
          model_version=info["version"],
          input_tokens=input_tokens,

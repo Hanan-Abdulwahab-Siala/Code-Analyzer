@@ -260,6 +260,7 @@ def main():
       "========================================\n"
       f"Language:                  {language}\n"
       f"Task:                      {task}\n"
+      f"Model family:              {model_family}\n"
       f"Model type:                {model_type}\n"
       f"Model version:             {model_version}\n"
       f"Input tokens:              {input_tokens}\n"

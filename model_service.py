@@ -40,9 +40,9 @@ MISTRAL_CHECKPOINTS = {
       "HA-Siala/RefactoringPy-v0.1",
    ("Python", "Refactoring", 1, "Full Model"):
       "HA-Siala/RefactoringPy-full-v0.1",
-   ("Java", "Refactoring", 1, "LoRA Adapter"):
+   ("Java", "Flaws + Refactoring", 1, "LoRA Adapter"):
       "HA-Siala/RefactoringJava-v0.1",
-   ("Java", "Refactoring", 1, "Full Model"):
+   ("Java", "Flaws + Refactoring", 1, "Full Model"):
       "HA-Siala/RefactoringJava-full-v0.1",
 }
 # ------------------------------------------------------------
@@ -577,7 +577,7 @@ def _format_time(seconds):
    result += (f"{remaining_seconds:.6f}s")
    return result
 # ------------------------------------------------------------
-def append_inference_metrics(final_output, language, task, model_type, model_version, input_tokens, generated_tokens, inference_time):
+def append_inference_metrics(final_output, language, task, model_family, model_type, model_version, input_tokens, generated_tokens, inference_time):
    if input_tokens > 0:
       time_per_input_token = (inference_time / input_tokens)
    else:
@@ -592,6 +592,7 @@ def append_inference_metrics(final_output, language, task, model_type, model_ver
       "===========================================\n"
       f"Language:                  {language}\n"
       f"Task:                      {task}\n"
+      f"Model family:              {model_family}\n"
       f"Model type:                {model_type}\n"
       f"Model version:             {model_version}\n"
       f"Input tokens:              {input_tokens}\n"
