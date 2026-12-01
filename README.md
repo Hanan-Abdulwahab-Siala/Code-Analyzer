@@ -185,6 +185,14 @@ def corrected_function():
 
 ---
 
+## Related links
+
+Mamba
+Python
+Java
+
+---
+
 ## Supported Models
 
 The project uses models hosted on Hugging Face. You may need to make sure the required model repositories are accessible from your environment.
