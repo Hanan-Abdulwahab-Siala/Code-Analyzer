@@ -185,7 +185,7 @@ def corrected_function():
 
 ---
 
-## Related links
+## Related GitHub repositories
 
 - **Mamba:** [Mamba](https://github.com/Hanan-Abdulwahab-Siala/Mamba)
 - **Python:** [PyFlows](https://github.com/Hanan-Abdulwahab-Siala/PyFlows)
