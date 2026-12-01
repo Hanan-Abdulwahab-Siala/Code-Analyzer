@@ -187,10 +187,10 @@ def corrected_function():
 
 ## Related links
 
-Mamba
-Python
-Java
-
+- **Mamba:** [Mamba](https://github.com/Hanan-Abdulwahab-Siala/Mamba)
+- **Python:** [PyFlows](https://github.com/Hanan-Abdulwahab-Siala/PyFlows)
+- **Java:** [JavaFlaws](https://github.com/Hanan-Abdulwahab-Siala/JavaFlaws)
+  
 ---
 
 ## Supported Models
