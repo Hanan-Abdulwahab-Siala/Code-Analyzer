@@ -302,3 +302,5 @@ http://localhost:7860
 Your Gradio application should now be accessible through your local browser.
 
 **Note:** If you close either terminal, the application or SSH tunnel will stop working. Make sure that the SLURM job remains active while using the application.
+
+---
