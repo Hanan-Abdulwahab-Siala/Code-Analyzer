@@ -199,12 +199,12 @@ Mistral + Python + Refactoring + Version 1 + Full Model
 ---
 Mistral + Java + Refactoring + Version 1 + LoRA Adapter
 ```bash
- python analyze.py input/sample.java --language Java --model-family Mistral --task "Refactoring" --model-version 1 --model-type "LoRA Adapter" 
+ python analyze.py input/sample.java --language Java --model-family Mistral --model-version 1 --model-type "LoRA Adapter" 
 ```
 
 Mistral + Java + Refactoring + Version 1 + Full Model
 ```bash
- python analyze.py input/sample.java --language Java --model-family Mistral --task "Refactoring" --model-version 1 --model-type "Full Model" 
+ python analyze.py input/sample.java --language Java --model-family Mistral --model-version 1 --model-type "Full Model" 
 ```
 ---
 
