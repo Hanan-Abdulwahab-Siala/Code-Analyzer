@@ -230,7 +230,7 @@ DeepSeek + Python + Version 1 + Full Model
 ---
 DeepSeek + Java + Version 1 + LoRA Adapter
  ```bash
- python analyze.java input/sample.py --language Java --model-family DeepSeek --model-version 1 --model-type "LoRA Adapter" 
+ python analyze.java input/sample.java --language Java --model-family DeepSeek --model-version 1 --model-type "LoRA Adapter" 
 ```
 
 DeepSeek + Java + Version 1 + Full Model
